@@ -41,13 +41,13 @@
     "@vitest/ui": "^5.1.2",
     "browserslist": "^4.29.6",
     "esbuild": "~0.28.2",
-    "knip": "^6.49.0",
-    "lefthook": "^2.2.4",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "knip": "^6.53.0",
+    "lefthook": "^2.3.2",
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^7.0.2",
-    "vite": "^8.4.0",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
