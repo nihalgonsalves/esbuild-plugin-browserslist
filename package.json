@@ -39,19 +39,19 @@
     "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/ui": "^5.1.2",
-    "browserslist": "^4.29.6",
+    "browserslist": "^4.30.0",
     "esbuild": "~0.28.2",
-    "knip": "^6.56.0",
+    "knip": "^6.57.0",
     "lefthook": "^2.3.3",
-    "oxfmt": "^0.83.0",
-    "oxlint": "^1.98.0",
-    "oxlint-tsgolint": "^7.0.2009",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.4",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.99.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
     "vitest": "^5.1.2"
   },
   "peerDependencies": {
-    "browserslist": "^4.29.6",
+    "browserslist": "^4.30.0",
     "esbuild": "~0.28.2"
   },
   "engines": {
