@@ -5,10 +5,11 @@
     "customGroups": [
       {
         "groupName": "org-scope",
-        "elementNamePattern": ["@nihalgonsalves"]
+        "elementNamePattern": ["@nihalgonsalves/**"]
       }
     ],
     "groups": [
+      ["side_effect", "side_effect_style"],
       ["builtin"],
       ["external", "type-external"],
       ["org-scope"],

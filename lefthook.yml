@@ -9,7 +9,7 @@ pre-commit:
       stage_fixed: true
     oxlint:
       glob: "*.{js,ts,jsx,tsx,mjs,mts,cjs,cts}"
-      run: pnpm oxlint --type-aware --fix {staged_files}
+      run: pnpm oxlint --type-aware --fix --no-error-on-unmatched-pattern {staged_files}
       stage_fixed: true
     typescript-build:
       glob: "*.{js,ts,jsx,tsx,mjs,mts,cjs,cts}"
