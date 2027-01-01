@@ -17,7 +17,7 @@ jobs:
       contents: write # release-please: create tags and releases
       pull-requests: write # release-please: open/update the release PR
     steps:
-      - uses: googleapis/release-please-action@v5.0.0
+      - uses: googleapis/release-please-action@v5.0.4
         id: release
 
   publish:
@@ -37,7 +37,7 @@ jobs:
           persist-credentials: false
       # waiting on: https://github.com/actions/setup-node/issues/531
       - run: corepack enable
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         with:
           node-version: 26
           registry-url: "https://registry.npmjs.org"
